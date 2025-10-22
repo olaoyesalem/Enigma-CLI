@@ -4,7 +4,7 @@ A simple, interactive command-line tool for encrypting and decrypting data using
 
 **Built by:** [olaoyesalem](https://github.com/olaoyesalem)
 
-https://media3.giphy.com/media/Xwsalf75E7W5aMEmk4/giphy.gif?cid=9b38fe91f75d02593b7dda5dd134ce69513f546b4d4c6767&ep=v1_user_favorites&rid=giphy.gif&ct=g
+
 
 
 ---
